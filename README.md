@@ -1,5 +1,3 @@
-"# APIALUNOS" 
-"# APIALUNOS" 
-"# APIALUNOS" 
-"# APIAluno" 
-"# APIAluno" 
+#Atividade Back End de api alunos
+#GET
+#POST
